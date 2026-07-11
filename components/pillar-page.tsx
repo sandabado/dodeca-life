@@ -13,7 +13,7 @@ type Tone = {
   border: string
   bg: string
   button: string
-  buttonVariant: "ember" | "gold" | "sage" | "teal" | "violet"
+  buttonVariant: "ember" | "halo" | "house-earth" | "flux" | "plasma"
   sectionBorder: string
   softAccent: string
   solid: SolidType
@@ -68,18 +68,18 @@ export function PillarHero({
           >
             {eyebrow}
           </p>
-          <h1 className="mt-5 font-display text-5xl font-bold text-moonstone sm:text-6xl">
+          <h1 className="mt-5 font-display text-5xl font-bold text-bone sm:text-6xl">
             {title}
           </h1>
           <p className={`mt-4 font-display text-2xl italic ${tone.softAccent}`}>
             {tagline}
           </p>
           <span
-            className={`mt-5 inline-flex rounded-full border ${tone.border} bg-obsidian/58 px-3 py-1 font-mono text-xs ${tone.accent}`}
+            className={`mt-5 inline-flex rounded-full border ${tone.border} bg-void/58 px-3 py-1 font-mono text-xs ${tone.accent}`}
           >
             {status}
           </span>
-          <div className="mt-8 max-w-2xl space-y-5 text-lg leading-8 text-moonstone/80">
+          <div className="mt-8 max-w-2xl space-y-5 text-lg leading-8 text-bone/80">
             {body}
           </div>
         </div>

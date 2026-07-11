@@ -101,15 +101,15 @@ export function StarReadingForm() {
 
   if (state === "error") {
     return (
-      <div className="mx-auto max-w-xl rounded-lg border border-red-500/30 bg-obsidian/84 p-8 text-center">
+      <div className="card-punk mx-auto max-w-xl border-ember/50 p-8 text-center">
         <h2 className="font-display text-2xl text-red-300">
           Something went wrong.
         </h2>
-        <p className="mt-3 text-sm text-moonstone/62">
+        <p className="mt-3 text-sm text-ghost">
           Your reading did not generate. Please try again.
         </p>
-        <Button variant="pinkOutline" className="mt-6" onClick={reset}>
-          Try Again
+        <Button variant="outline" className="mt-6" onClick={reset}>
+          <span>Try Again</span>
         </Button>
       </div>
     )
@@ -119,7 +119,7 @@ export function StarReadingForm() {
     <form onSubmit={handleSubmit} className="mx-auto max-w-2xl space-y-6">
       <div className="grid gap-6 md:grid-cols-3">
         <div className="space-y-2">
-          <Label htmlFor="birthDate" className="text-gold">
+          <Label htmlFor="birthDate" className="block font-mono text-xs tracking-wider text-plasma uppercase">
             <Calendar className="h-3.5 w-3.5" />
             Birth Date
           </Label>
@@ -129,7 +129,7 @@ export function StarReadingForm() {
             type="date"
             max={new Date().toISOString().split("T")[0]}
             required
-            className="border-gold/20 bg-obsidian/80 text-moonstone"
+            className="rounded-none"
           />
           {errors.birthDate ? (
             <p className="font-mono text-xs text-red-300">{errors.birthDate}</p>
@@ -137,7 +137,7 @@ export function StarReadingForm() {
         </div>
 
         <div className="space-y-2">
-          <Label htmlFor="birthTime" className="text-gold">
+          <Label htmlFor="birthTime" className="block font-mono text-xs tracking-wider text-plasma uppercase">
             <Clock className="h-3.5 w-3.5" />
             Birth Time
           </Label>
@@ -145,15 +145,15 @@ export function StarReadingForm() {
             id="birthTime"
             name="birthTime"
             type="time"
-            className="border-gold/20 bg-obsidian/80 text-moonstone"
+            className="rounded-none"
           />
-          <p className="font-mono text-xs text-moonstone/42">
+          <p className="font-mono text-xs text-ghost/60">
             Leave blank if unknown
           </p>
         </div>
 
         <div className="space-y-2">
-          <Label htmlFor="birthPlace" className="text-gold">
+          <Label htmlFor="birthPlace" className="block font-mono text-xs tracking-wider text-plasma uppercase">
             <MapPin className="h-3.5 w-3.5" />
             Birth Place
           </Label>
@@ -163,7 +163,7 @@ export function StarReadingForm() {
             type="text"
             placeholder="City, State, Country"
             required
-            className="border-gold/20 bg-obsidian/80 text-moonstone"
+            className="rounded-none"
           />
           {errors.birthPlace ? (
             <p className="font-mono text-xs text-red-300">
@@ -175,7 +175,7 @@ export function StarReadingForm() {
 
       <div className="grid gap-6 md:grid-cols-2">
         <div className="space-y-2">
-          <Label htmlFor="email" className="text-gold">
+          <Label htmlFor="email" className="block font-mono text-xs tracking-wider text-plasma uppercase">
             <Mail className="h-3.5 w-3.5" />
             Email
           </Label>
@@ -185,7 +185,7 @@ export function StarReadingForm() {
             type="email"
             placeholder="you@example.com"
             required
-            className="border-gold/20 bg-obsidian/80 text-moonstone"
+            className="rounded-none"
           />
           {errors.email ? (
             <p className="font-mono text-xs text-red-300">{errors.email}</p>
@@ -193,30 +193,30 @@ export function StarReadingForm() {
         </div>
 
         <div className="space-y-2">
-          <Label htmlFor="phone" className="text-gold">
+          <Label htmlFor="phone" className="block font-mono text-xs tracking-wider text-plasma uppercase">
             <Phone className="h-3.5 w-3.5" />
-            Phone <span className="text-moonstone/42">(optional)</span>
+            Phone <span className="text-ghost/60">(optional)</span>
           </Label>
           <Input
             id="phone"
             name="phone"
             type="tel"
             placeholder="(555) 555-5555"
-            className="border-gold/20 bg-obsidian/80 text-moonstone"
+            className="rounded-none"
           />
         </div>
       </div>
 
-      <label className="flex items-start gap-3 text-xs leading-6 text-moonstone/64">
+      <label className="flex items-start gap-3 text-xs leading-6 text-ghost">
         <input
           name="consent"
           type="checkbox"
           defaultChecked
-          className="mt-1 h-4 w-4 rounded border-gold/30 accent-[#ff2fb3]"
+          className="mt-1 h-4 w-4 rounded-none border-mercury accent-[#B026FF]"
         />
         <span>
-          I consent to receive my Whole Body Design Reading and occasional
-          updates from WholeBody Design. My birth data is used solely for
+          I consent to receive my Dodecanic Reading and occasional
+          updates from dodeca.life. My birth data is used solely for
           generating my reading and is never sold or shared.
         </span>
       </label>
@@ -234,13 +234,13 @@ export function StarReadingForm() {
         ) : (
           <>
             <Sparkles className="mr-2 h-4 w-4" />
-            Calculate My House →
+            <span>Calculate House →</span>
           </>
         )}
       </Button>
 
-      <p className="text-center font-mono text-xs text-moonstone/48">
-        Takes 60 seconds. 100% confidential. Data encrypted.
+      <p className="text-center font-mono text-xs text-ghost/60">
+        <span className="pulse-dot mr-2" />60 SEC · ENCRYPTED · NO EMAIL REQUIRED
       </p>
     </form>
   )

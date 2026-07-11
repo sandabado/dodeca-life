@@ -23,15 +23,15 @@ export default function ReadingPage() {
   return (
     <PageShell bridge="reading">
       <section className="relative overflow-hidden px-6 py-20 text-center sm:py-24">
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_0%,rgba(212,175,55,0.16),transparent_38%),radial-gradient(circle_at_20%_20%,rgba(109,74,255,0.14),transparent_30%)]" />
+        <div className="absolute inset-0 grid-bg opacity-40" />
         <div className="relative mx-auto max-w-5xl">
-          <p className="font-mono text-xs tracking-[0.3em] text-gold uppercase">
-            Whole Body Design Reading
+          <p className="font-mono text-xs tracking-[0.3em] text-plasma uppercase">
+            Dodecanic Reading
           </p>
-          <h1 className="mt-6 font-display text-5xl font-bold text-moonstone sm:text-6xl">
-            Discover Your House
+          <h1 className="mt-6 font-display text-5xl font-bold text-bone sm:text-6xl">
+            Decode Your House
           </h1>
-          <p className="mx-auto mt-6 max-w-2xl text-lg leading-8 text-moonstone/75">
+          <p className="mx-auto mt-6 max-w-2xl text-lg leading-8 text-ghost">
             Enter your birth data. The Dodecahedron maps twelve Houses. Yours is
             written in the coordinates of your arrival.
           </p>
@@ -42,21 +42,21 @@ export default function ReadingPage() {
           >
             <h2
               id="how-it-works"
-              className="text-center font-display text-2xl text-gold"
+              className="text-center font-display text-2xl text-halo"
             >
               How It Works
             </h2>
             <div className="mt-6 grid gap-4 md:grid-cols-3">
               {steps.map(([number, title, body]) => (
                 <div
-                  className="rounded-lg border border-gold/15 bg-obsidian/72 p-5"
+                  className="card-punk hud-frame p-5"
                   key={number}
                 >
-                  <p className="font-mono text-xs text-gold">{number}</p>
-                  <h3 className="mt-3 font-display text-xl text-moonstone">
+                  <p className="font-mono text-xs text-plasma">{number}</p>
+                  <h3 className="mt-3 font-display text-xl text-bone">
                     {title}
                   </h3>
-                  <p className="mt-3 text-sm leading-6 text-moonstone/65">
+                  <p className="mt-3 text-sm leading-6 text-ghost">
                     {body}
                   </p>
                 </div>
@@ -64,11 +64,11 @@ export default function ReadingPage() {
             </div>
           </section>
 
-          <div className="mx-auto mt-12 max-w-4xl rounded-lg border border-gold/15 bg-obsidian/76 p-6 text-left shadow-2xl backdrop-blur-md sm:p-8">
+          <div className="card-punk hud-frame mx-auto mt-12 max-w-4xl p-6 text-left glow-border-plasma backdrop-blur-md sm:p-8">
             <StarReadingForm />
           </div>
-          <p className="mt-5 font-mono text-xs text-moonstone/40">
-            Powered by fate.energy
+          <p className="mt-5 font-mono text-xs text-ghost/50">
+            <span className="pulse-dot mr-2" />60 SEC · ENCRYPTED · NO EMAIL REQUIRED
           </p>
         </div>
       </section>

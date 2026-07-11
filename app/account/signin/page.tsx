@@ -16,11 +16,11 @@ export default async function SignInPage({
   return (
     <>
       <SiteNav />
-      <section className="bg-obsidian px-6 py-24">
+      <section className="bg-void px-6 py-24">
         <Card className="mx-auto max-w-md bg-gray-900/80 p-8">
-          <h1 className="font-display text-3xl text-moonstone">Sign In</h1>
-          <p className="mt-3 text-sm text-moonstone/60">
-            Enter your email to open your WholeBody Design account.
+          <h1 className="font-display text-3xl text-bone">Sign In</h1>
+          <p className="mt-3 text-sm text-bone/60">
+            Enter your email to open your Dodeca.Life account.
           </p>
           {params.error ? (
             <p className="mt-4 rounded border border-ember/40 bg-ember/10 px-3 py-2 text-sm text-ember">

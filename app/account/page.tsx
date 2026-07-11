@@ -12,22 +12,22 @@ export default async function AccountPage() {
 
   return (
     <PageShell>
-      <PageHero eyebrow="WholeBody Design" title="Your Account">
+      <PageHero eyebrow="Dodeca.Life" title="Your Account">
         <p>Signed in as {session.user.email}.</p>
       </PageHero>
       <section className="px-6 py-16">
-        <Card className="mx-auto max-w-2xl border-gold/15 bg-obsidian/82 p-7 text-center">
-          <h2 className="font-display text-3xl text-gold">
+        <Card className="mx-auto max-w-2xl border-halo/15 bg-void/82 p-7 text-center">
+          <h2 className="font-display text-3xl text-halo">
             Your Design Network
           </h2>
-          <p className="mt-4 text-moonstone/70">
+          <p className="mt-4 text-bone/70">
             Return to your House reading or enter the sovereign creator network.
           </p>
           <div className="mt-7 flex flex-wrap justify-center gap-3">
             <Button asChild>
               <Link href="/reading">Get Your Reading</Link>
             </Button>
-            <Button variant="violet" asChild>
+            <Button variant="plasma" asChild>
               <Link href="/guild">Explore the Guild</Link>
             </Button>
           </div>

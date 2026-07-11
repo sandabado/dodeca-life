@@ -19,18 +19,18 @@ export function SiteNavClient({ isLoggedIn }: { isLoggedIn: boolean }) {
   const close = () => setOpen(false)
 
   return (
-    <nav className="sticky top-0 z-50 border-b border-gold/10 bg-obsidian/90 backdrop-blur-md">
+    <nav className="sticky top-0 z-50 border-b border-mercury bg-void/95 backdrop-blur-md">
       <div className="mx-auto grid max-w-7xl grid-cols-[1fr_auto] items-center gap-5 px-6 py-4 lg:grid-cols-[1fr_auto_1fr]">
         <Link
           href="/"
-          className="font-display text-lg font-semibold tracking-wide text-moonstone transition hover:text-gold"
+          className="font-mono text-lg font-bold tracking-tight text-bone transition hover:text-flux"
         >
-          ⊙ WholeBody Design
+          <span className="text-plasma">⊙</span> dodeca<span className="text-flux">.</span>life
         </Link>
         <div className="hidden items-center gap-6 lg:flex">
           {links.map(([label, href]) => (
             <Link
-              className="text-sm text-moonstone/75 transition hover:text-gold"
+              className="font-mono text-sm text-ghost transition hover:text-bone"
               href={href}
               key={href}
             >
@@ -42,13 +42,13 @@ export function SiteNavClient({ isLoggedIn }: { isLoggedIn: boolean }) {
           {isLoggedIn ? (
             <div className="group relative">
               <button
-                className="flex items-center gap-1 px-3 py-2 text-sm text-moonstone/75 transition hover:text-gold"
+                className="flex items-center gap-1 px-3 py-2 font-mono text-sm text-ghost transition hover:text-bone"
                 type="button"
               >
                 Account <ChevronDown className="size-3.5" />
               </button>
               <div className="pointer-events-none absolute top-full right-0 w-48 pt-2 opacity-0 transition group-focus-within:pointer-events-auto group-focus-within:opacity-100 group-hover:pointer-events-auto group-hover:opacity-100">
-                <div className="rounded-lg border border-gold/15 bg-obsidian p-2 shadow-xl">
+                <div className="border border-mercury bg-carbon p-2 shadow-xl">
                   <Link
                     className="block rounded px-3 py-2 text-sm hover:bg-white/5"
                     href="/account"
@@ -74,14 +74,14 @@ export function SiteNavClient({ isLoggedIn }: { isLoggedIn: boolean }) {
             </div>
           ) : (
             <Link
-              className="px-3 py-2 text-sm text-moonstone/75 transition hover:text-gold"
+              className="btn-punk px-4 py-2 text-sm"
               href="/account/signin"
             >
               Sign In
             </Link>
           )}
-          <Button size="sm" variant="gold" asChild>
-            <Link href="/reading">Get Your Reading →</Link>
+          <Button size="sm" variant="default" asChild>
+            <Link href="/reading"><span>Get Reading</span></Link>
           </Button>
         </div>
         <Button
@@ -97,12 +97,12 @@ export function SiteNavClient({ isLoggedIn }: { isLoggedIn: boolean }) {
         </Button>
       </div>
       <div
-        className={`overflow-hidden border-t border-gold/10 transition-[max-height,opacity] lg:hidden ${open ? "max-h-[40rem] opacity-100" : "max-h-0 opacity-0"}`}
+        className={`overflow-hidden border-t border-mercury transition-[max-height,opacity] lg:hidden ${open ? "max-h-[40rem] opacity-100" : "max-h-0 opacity-0"}`}
       >
         <div className="mx-auto grid max-w-7xl gap-2 px-6 py-4">
           {links.map(([label, href]) => (
             <Link
-              className="rounded px-3 py-3 hover:bg-white/5"
+              className="rounded-none px-3 py-3 font-mono text-sm text-ghost hover:bg-ash hover:text-bone"
               href={href}
               key={href}
               onClick={close}
@@ -111,15 +111,15 @@ export function SiteNavClient({ isLoggedIn }: { isLoggedIn: boolean }) {
             </Link>
           ))}
           <Link
-            className="rounded px-3 py-3 hover:bg-white/5"
+            className="rounded-none px-3 py-3 font-mono text-sm text-ghost hover:bg-ash hover:text-bone"
             href={isLoggedIn ? "/account" : "/account/signin"}
             onClick={close}
           >
             {isLoggedIn ? "Account" : "Sign In"}
           </Link>
-          <Button className="mt-2 w-full" variant="gold" asChild>
+          <Button className="mt-2 w-full" variant="default" asChild>
             <Link href="/reading" onClick={close}>
-              Get Your Reading →
+              <span>Get Reading</span>
             </Link>
           </Button>
         </div>

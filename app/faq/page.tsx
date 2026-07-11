@@ -65,7 +65,7 @@ const sections = [
       ],
       [
         "How does this connect to wholebody.earth?",
-        "wholebody.earth is the product site; wholebody.design is the discovery and network layer. Guild members receive 15% off .earth products.",
+        "wholebody.earth is the product site; dodeca.life is the discovery and network layer. Guild members receive 15% off .earth products.",
       ],
     ],
   ],
@@ -74,16 +74,16 @@ const sections = [
 export default function FaqPage() {
   return (
     <PageShell bridge="faq">
-      <section className="relative overflow-hidden border-b border-gold/10 px-6 py-20 text-center sm:py-24">
+      <section className="relative overflow-hidden border-b border-halo/10 px-6 py-20 text-center sm:py-24">
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_0%,rgba(212,175,55,0.18),transparent_34%),radial-gradient(circle_at_20%_18%,rgba(109,74,255,0.14),transparent_28%)]" />
         <div className="relative mx-auto max-w-4xl">
-          <p className="font-mono text-xs tracking-[0.3em] text-gold uppercase">
+          <p className="font-mono text-xs tracking-[0.3em] text-halo uppercase">
             FAQ
           </p>
-          <h1 className="mt-5 font-display text-5xl font-bold text-moonstone sm:text-6xl">
+          <h1 className="mt-5 font-display text-5xl font-bold text-bone sm:text-6xl">
             Frequently Asked Questions
           </h1>
-          <p className="mx-auto mt-6 max-w-2xl text-lg leading-8 text-moonstone/75">
+          <p className="mx-auto mt-6 max-w-2xl text-lg leading-8 text-bone/75">
             Clear answers for the questions that matter before you enter the
             system.
           </p>
@@ -94,22 +94,22 @@ export default function FaqPage() {
           <section
             className={
               index % 2
-                ? "rounded-xl border border-gold/10 bg-obsidian/70 p-6 sm:p-8"
+                ? "rounded-xl border border-halo/10 bg-void/70 p-6 sm:p-8"
                 : ""
             }
             key={title}
           >
-            <h2 className="font-display text-3xl text-gold">{title}</h2>
+            <h2 className="font-display text-3xl text-halo">{title}</h2>
             <div className="mt-6 space-y-3">
               {items.map(([question, answer]) => (
                 <details
-                  className="rounded-lg border border-gold/15 bg-obsidian/82 p-5"
+                  className="rounded-lg border border-halo/15 bg-void/82 p-5"
                   key={question}
                 >
-                  <summary className="cursor-pointer font-display text-xl text-moonstone">
+                  <summary className="cursor-pointer font-display text-xl text-bone">
                     {question}
                   </summary>
-                  <p className="mt-3 text-sm leading-6 text-moonstone/68">
+                  <p className="mt-3 text-sm leading-6 text-bone/68">
                     {answer}
                   </p>
                 </details>
@@ -118,14 +118,14 @@ export default function FaqPage() {
           </section>
         ))}
       </div>
-      <section className="border-t border-gold/10 bg-obsidian/70 px-6 py-20 text-center">
-        <h2 className="font-display text-3xl text-gold">
+      <section className="border-t border-halo/10 bg-void/70 px-6 py-20 text-center">
+        <h2 className="font-display text-3xl text-halo">
           Find Your Coordinate
         </h2>
-        <p className="mt-5 text-lg text-moonstone/70">
+        <p className="mt-5 text-lg text-bone/70">
           The reading is the clearest way to begin.
         </p>
-        <Button className="mt-8" size="lg" variant="gold" asChild>
+        <Button className="mt-8" size="lg" variant="halo" asChild>
           <Link href="/reading">Get Your Reading →</Link>
         </Button>
       </section>

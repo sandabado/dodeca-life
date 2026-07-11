@@ -6,12 +6,12 @@ export default function PrivacyPage() {
       <PageHero eyebrow="Legal" title="Privacy Policy">
         <p>
           Effective July 10, 2026. We collect only what is needed to provide
-          Whole Body Design readings, accounts, memberships, and support.
+          Dodecanic System readings, accounts, memberships, and support.
         </p>
       </PageHero>
-      <article className="mx-auto max-w-4xl space-y-10 px-6 py-20 leading-7 text-moonstone/72">
+      <article className="mx-auto max-w-4xl space-y-10 px-6 py-20 leading-7 text-bone/72">
         <section>
-          <h2 className="font-display text-2xl text-gold">What We Collect</h2>
+          <h2 className="font-display text-2xl text-halo">What We Collect</h2>
           <p className="mt-4">
             A reading may require birth date, time, place, email, and optional
             phone number. Accounts and purchases require the information
@@ -19,7 +19,7 @@ export default function PrivacyPage() {
           </p>
         </section>
         <section>
-          <h2 className="font-display text-2xl text-gold">How We Use It</h2>
+          <h2 className="font-display text-2xl text-halo">How We Use It</h2>
           <p className="mt-4">
             We use your information to calculate your House, maintain your
             account, process membership, and respond to support requests. We do
@@ -27,7 +27,7 @@ export default function PrivacyPage() {
           </p>
         </section>
         <section>
-          <h2 className="font-display text-2xl text-gold">
+          <h2 className="font-display text-2xl text-halo">
             Security & Retention
           </h2>
           <p className="mt-4">
@@ -38,18 +38,18 @@ export default function PrivacyPage() {
           </p>
         </section>
         <section>
-          <h2 className="font-display text-2xl text-gold">Your Rights</h2>
+          <h2 className="font-display text-2xl text-halo">Your Rights</h2>
           <p className="mt-4">
             Depending on your location, you may request access, correction,
             deletion, or portability of your data, and may object to or restrict
-            certain processing. Contact hello@wholebody.design to make a
+            certain processing. Contact hello@dodeca.life to make a
             request. We honor applicable GDPR and CCPA rights.
           </p>
         </section>
         <section>
-          <h2 className="font-display text-2xl text-gold">Contact</h2>
+          <h2 className="font-display text-2xl text-halo">Contact</h2>
           <p className="mt-4">
-            Privacy questions can be sent to hello@wholebody.design.
+            Privacy questions can be sent to hello@dodeca.life.
           </p>
         </section>
       </article>

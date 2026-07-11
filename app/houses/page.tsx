@@ -26,7 +26,7 @@ const houses = [
     house: "II",
     pillar: "Studios",
     symbol: "🜄",
-    tone: "teal",
+    tone: "flux",
   },
   {
     archetype: "Signal",
@@ -35,7 +35,7 @@ const houses = [
     house: "III",
     pillar: "Press",
     symbol: "🜁",
-    tone: "gold",
+    tone: "halo",
   },
   {
     archetype: "Ground",
@@ -44,7 +44,7 @@ const houses = [
     house: "IV",
     pillar: "Foundation",
     symbol: "🜃",
-    tone: "sage",
+    tone: "house-earth",
   },
   {
     archetype: "Sovereign",
@@ -53,7 +53,7 @@ const houses = [
     house: "V",
     pillar: "Guardian",
     symbol: "⊙",
-    tone: "violet",
+    tone: "plasma",
   },
   {
     archetype: "Service",
@@ -71,7 +71,7 @@ const houses = [
     house: "VII",
     pillar: "Studios",
     symbol: "🜄",
-    tone: "teal",
+    tone: "flux",
   },
   {
     archetype: "Transformation",
@@ -80,7 +80,7 @@ const houses = [
     house: "VIII",
     pillar: "Press",
     symbol: "🜁",
-    tone: "gold",
+    tone: "halo",
   },
   {
     archetype: "Expansion",
@@ -89,7 +89,7 @@ const houses = [
     house: "IX",
     pillar: "Foundation",
     symbol: "🜃",
-    tone: "sage",
+    tone: "house-earth",
   },
   {
     archetype: "Authority",
@@ -98,7 +98,7 @@ const houses = [
     house: "X",
     pillar: "Guardian",
     symbol: "⊙",
-    tone: "violet",
+    tone: "plasma",
   },
   {
     archetype: "Gathering",
@@ -116,7 +116,7 @@ const houses = [
     house: "XII",
     pillar: "Studios",
     symbol: "🜄",
-    tone: "teal",
+    tone: "flux",
   },
 ] as const
 
@@ -131,25 +131,25 @@ const elementGroups = [
     element: "Air",
     houses: ["III", "VIII"],
     symbol: "🜁",
-    tone: "gold",
+    tone: "halo",
   },
   {
     element: "Water",
     houses: ["II", "VII", "XII"],
     symbol: "🜄",
-    tone: "teal",
+    tone: "flux",
   },
   {
     element: "Earth",
     houses: ["IV", "IX"],
     symbol: "🜃",
-    tone: "sage",
+    tone: "house-earth",
   },
   {
     element: "Ether",
     houses: ["V", "X"],
     symbol: "⊙",
-    tone: "violet",
+    tone: "plasma",
   },
 ] as const
 
@@ -179,30 +179,30 @@ const pillarPaths = {
 const toneClasses = {
   ember:
     "border-ember/25 hover:border-ember/70 hover:shadow-[0_0_28px_rgba(194,84,45,0.18)] text-ember",
-  gold: "border-gold/25 hover:border-gold/70 hover:shadow-[0_0_28px_rgba(212,175,55,0.18)] text-gold",
-  sage: "border-sage/25 hover:border-sage/70 hover:shadow-[0_0_28px_rgba(74,103,65,0.18)] text-sage",
-  teal: "border-teal/25 hover:border-teal/70 hover:shadow-[0_0_28px_rgba(43,168,160,0.18)] text-teal",
-  violet:
-    "border-violet/25 hover:border-violet/70 hover:shadow-[0_0_28px_rgba(109,74,255,0.18)] text-violet",
+  halo: "border-halo/25 hover:border-halo/70 hover:shadow-[0_0_28px_rgba(255,215,0,0.18)] text-halo",
+  "house-earth": "border-house-earth/25 hover:border-house-earth/70 hover:shadow-[0_0_28px_rgba(136,255,68,0.18)] text-house-earth",
+  flux: "border-flux/25 hover:border-flux/70 hover:shadow-[0_0_28px_rgba(0,255,194,0.18)] text-flux",
+  plasma:
+    "border-plasma/25 hover:border-plasma/70 hover:shadow-[0_0_28px_rgba(176,38,255,0.18)] text-plasma",
 }
 
 const textTone = {
   ember: "text-ember",
-  gold: "text-gold",
-  sage: "text-sage",
-  teal: "text-teal",
-  violet: "text-violet",
+  halo: "text-halo",
+  "house-earth": "text-house-earth",
+  flux: "text-flux",
+  plasma: "text-plasma",
 }
 
 const housesTone = {
-  accent: "text-pink-light",
-  bg: "from-obsidian/82 via-pink/16 to-obsidian/76",
-  border: "border-pink/25",
+  accent: "text-plasma",
+  bg: "from-void/82 via-plasma/16 to-void/76",
+  border: "border-plasma/25",
   button:
-    "bg-pink text-white shadow-[0_0_28px_rgba(255,47,179,0.3)] hover:bg-pink/90 hover:shadow-[0_0_34px_rgba(255,47,179,0.42)]",
-  buttonVariant: "violet" as const,
-  sectionBorder: "border-pink/10",
-  softAccent: "text-pink-light/72",
+    "bg-plasma text-void shadow-[0_0_28px_rgba(176,38,255,0.3)] hover:bg-plasma/90 hover:shadow-[0_0_34px_rgba(176,38,255,0.42)]",
+  buttonVariant: "plasma" as const,
+  sectionBorder: "border-plasma/10",
+  softAccent: "text-plasma/72",
   solid: "heroDodecahedron" as const,
 }
 
@@ -218,7 +218,7 @@ export default function HousesPage() {
               Earth. This is your design.
             </p>
             <Button size="lg" asChild>
-              <Link href="/reading">Get Your Whole Body Design Reading →</Link>
+              <Link href="/reading">Get Your Dodecanic Reading →</Link>
             </Button>
           </>
         }
@@ -235,7 +235,7 @@ export default function HousesPage() {
         tone={housesTone}
       >
         <div className="mx-auto max-w-5xl text-center">
-          <p className="mx-auto max-w-3xl text-lg leading-8 text-moonstone/78">
+          <p className="mx-auto max-w-3xl text-lg leading-8 text-bone/78">
             The Dodecahedron has twelve faces. In the Whole Body system, each
             face is a House. Your House is determined by your birth data — date,
             time, and place. Together, they map your sovereignty layer, your
@@ -248,11 +248,11 @@ export default function HousesPage() {
               ["Archetype", "The role your House plays in the system"],
               ["Pillar", "Where your design manifests in the world"],
             ].map(([title, body]) => (
-              <Card className="border-gold/15 bg-obsidian/82 p-6" key={title}>
-                <h3 className="font-display text-2xl text-moonstone">
+              <Card className="border-halo/15 bg-void/82 p-6" key={title}>
+                <h3 className="font-display text-2xl text-bone">
                   {title}
                 </h3>
-                <p className="mt-3 text-sm leading-6 text-moonstone/64">
+                <p className="mt-3 text-sm leading-6 text-bone/64">
                   {body}
                 </p>
               </Card>
@@ -269,26 +269,26 @@ export default function HousesPage() {
           <div className="grid gap-5 md:grid-cols-3 lg:grid-cols-4">
             {houses.map((house) => (
               <Card
-                className={`flex min-h-64 flex-col bg-obsidian/82 p-6 transition ${toneClasses[house.tone]}`}
+                className={`flex min-h-64 flex-col bg-void/82 p-6 transition ${toneClasses[house.tone]}`}
                 key={house.house}
               >
                 <p className="font-mono text-xs tracking-[0.18em] uppercase">
                   House {house.house}
                 </p>
-                <h3 className="mt-4 font-display text-2xl text-moonstone">
+                <h3 className="mt-4 font-display text-2xl text-bone">
                   {house.archetype}
                 </h3>
-                <p className="mt-4 flex-1 text-sm leading-6 text-moonstone/68">
+                <p className="mt-4 flex-1 text-sm leading-6 text-bone/68">
                   {house.description}
                 </p>
-                <p className="mt-4 text-xs leading-5 text-moonstone/52 italic">
+                <p className="mt-4 text-xs leading-5 text-bone/52 italic">
                   {implications[house.house]}
                 </p>
                 <p className={`mt-6 font-mono text-xs ${textTone[house.tone]}`}>
                   {house.symbol} {house.element} · {house.pillar}
                 </p>
                 <a
-                  className="mt-4 text-xs text-moonstone/62 transition hover:text-gold"
+                  className="mt-4 text-xs text-bone/62 transition hover:text-halo"
                   href={`https://wholebody.earth/${pillarPaths[house.pillar]}`}
                 >
                   Explore {house.pillar} →
@@ -297,11 +297,11 @@ export default function HousesPage() {
             ))}
           </div>
           <div className="mt-10 text-center">
-            <p className="mb-5 text-moonstone/62">
+            <p className="mb-5 text-bone/62">
               Not sure which House you are?
             </p>
             <Button asChild>
-              <Link href="/reading">Get Your Whole Body Design Reading →</Link>
+              <Link href="/reading">Get Your Dodecanic Reading →</Link>
             </Button>
           </div>
         </div>
@@ -321,11 +321,11 @@ export default function HousesPage() {
 
               return (
                 <details
-                  className={`rounded-lg border bg-obsidian/82 p-5 ${toneClasses[group.tone]}`}
+                  className={`rounded-lg border bg-void/82 p-5 ${toneClasses[group.tone]}`}
                   key={group.element}
                   open={group.element === "Fire"}
                 >
-                  <summary className="cursor-pointer font-display text-2xl text-moonstone">
+                  <summary className="cursor-pointer font-display text-2xl text-bone">
                     <span className={textTone[group.tone]}>{group.symbol}</span>{" "}
                     {group.element} — Houses {group.houses.join(", ")}
                   </summary>
@@ -335,20 +335,20 @@ export default function HousesPage() {
                         className="rounded border border-white/8 bg-white/[0.03] p-4"
                         key={house.house}
                       >
-                        <p className="font-mono text-xs text-moonstone/48">
+                        <p className="font-mono text-xs text-bone/48">
                           House {house.house}
                         </p>
-                        <h3 className="mt-2 font-display text-xl text-moonstone">
+                        <h3 className="mt-2 font-display text-xl text-bone">
                           {house.archetype}
                         </h3>
-                        <p className="mt-2 text-sm leading-6 text-moonstone/64">
+                        <p className="mt-2 text-sm leading-6 text-bone/64">
                           {house.description}
                         </p>
                       </div>
                     ))}
                   </div>
                   <a
-                    className="mt-5 inline-block text-sm text-gold hover:text-gold/75"
+                    className="mt-5 inline-block text-sm text-halo hover:text-halo/75"
                     href={`https://wholebody.earth/${pillarPaths[groupHouses[0].pillar]}`}
                   >
                     Explore {groupHouses[0].pillar} →
@@ -369,7 +369,7 @@ export default function HousesPage() {
           <div className="grid gap-5 md:grid-cols-2">
             {[
               [
-                "Take the Whole Body Design Reading to discover your House.",
+                "Take the Dodecanic Reading to decode your House.",
                 "Get Your Reading",
                 "/reading",
               ],
@@ -380,12 +380,12 @@ export default function HousesPage() {
               ],
             ].map(([body, cta, href]) => (
               <Card
-                className="border-gold/15 bg-obsidian/82 p-6 text-center"
+                className="border-halo/15 bg-void/82 p-6 text-center"
                 key={cta}
               >
-                <p className="text-sm leading-6 text-moonstone/70">{body}</p>
+                <p className="text-sm leading-6 text-bone/70">{body}</p>
                 <Button
-                  variant={href === "/reading" ? "gold" : "violet"}
+                  variant={href === "/reading" ? "halo" : "plasma"}
                   className="mt-5"
                   asChild
                 >

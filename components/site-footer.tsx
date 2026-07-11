@@ -42,18 +42,18 @@ const columns = [
 
 export function SiteFooter() {
   return (
-    <footer className="border-t border-gold/20 bg-obsidian px-6 py-12">
+    <footer className="border-t border-mercury bg-carbon px-6 py-12">
       <div className="mx-auto max-w-7xl">
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
           {columns.map((column) => (
             <div key={column.title}>
-              <h2 className="font-mono text-xs tracking-widest text-gold uppercase">
+              <h2 className="font-mono text-xs tracking-widest text-plasma uppercase">
                 {column.title}
               </h2>
-              <ul className="mt-4 space-y-2 text-sm text-moonstone/70">
+              <ul className="mt-4 space-y-2 font-mono text-xs text-ghost">
                 {column.links.map(([label, href]) => (
                   <li key={label}>
-                    <Link className="transition hover:text-gold" href={href}>
+                    <Link className="transition hover:text-flux" href={href}>
                       {label}
                     </Link>
                   </li>
@@ -62,23 +62,25 @@ export function SiteFooter() {
             </div>
           ))}
         </div>
-        <p className="mt-12 text-center font-display text-lg text-gold italic">
+        <p className="mt-12 text-center font-display text-lg text-halo">
           So It Is Built. So It Holds. So It Is. 🍀
         </p>
-        <div className="mt-10 border-t border-gold/10 pt-7 text-center font-mono text-xs leading-6 text-moonstone/45">
+        <div className="mt-8 flex items-center justify-center gap-2 font-mono text-xs text-flux">
+          <span className="pulse-dot" /> SYSTEM STATUS: ONLINE
+        </div>
+        <div className="mt-6 border-t border-mercury pt-7 text-center font-mono text-xs leading-6 text-ghost/60">
           <p>
-            <Link className="hover:text-gold" href="/legal/privacy">
+            <Link className="hover:text-flux" href="/legal/privacy">
               Privacy Policy
             </Link>{" "}
             ·{" "}
-            <Link className="hover:text-gold" href="/legal/terms">
+            <Link className="hover:text-flux" href="/legal/terms">
               Terms
             </Link>{" "}
-            · Copyright © 2026 Whole Body Mastery LLC
+            · dodeca.life v1.0 · Copyright © 2026 Whole Body Mastery LLC
           </p>
           <p className="mt-2">
-            This site does not track you. We do not sell your data. We protect
-            it.
+            Encrypted. No tracking. No data sale. Protected.
           </p>
         </div>
       </div>

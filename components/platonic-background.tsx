@@ -20,63 +20,63 @@ import land110m from "world-atlas/land-110m.json"
 
 const SOLIDS = {
   bindu: {
-    color: "#6D4AFF",
+    color: "#B026FF",
     edges: false,
     opacity: 0.14,
     rotationSpeed: 0.08,
     scale: 1.35,
   },
   dodecahedron: {
-    color: "#6D4AFF",
+    color: "#B026FF",
     edges: true,
-    opacity: 0.16,
+    opacity: 0.4,
     rotationSpeed: 0.055,
     scale: 1.48,
   },
   heroDodecahedron: {
-    color: "#FF2FB3",
+    color: "#B026FF",
     edges: true,
-    opacity: 0.17,
+    opacity: 0.4,
     rotationSpeed: 0.055,
     scale: 1.5,
   },
   hexahedron: {
-    color: "#4A6741",
+    color: "#88FF44",
     edges: true,
     opacity: 0.14,
     rotationSpeed: 0.055,
     scale: 1.36,
   },
   icosahedron: {
-    color: "#2BA8A0",
+    color: "#00FFC2",
     edges: true,
     opacity: 0.15,
     rotationSpeed: 0.06,
     scale: 1.46,
   },
   octahedron: {
-    color: "#D4AF37",
+    color: "#FFD700",
     edges: true,
     opacity: 0.15,
     rotationSpeed: 0.065,
     scale: 1.4,
   },
   tetrahedron: {
-    color: "#C2542D",
+    color: "#FF4444",
     edges: true,
     opacity: 0.16,
     rotationSpeed: 0.07,
     scale: 1.4,
   },
   torus: {
-    color: "#D4AF37",
+    color: "#FFD700",
     edges: false,
     opacity: 0.06,
     rotationSpeed: 0.08,
     scale: 2.5,
   },
   starChart: {
-    color: "#D4AF37",
+    color: "#FFD700",
     edges: true,
     opacity: 0.22,
     rotationSpeed: 0.05,
@@ -186,14 +186,14 @@ function PlanetaryFaceLabels({ opacity }: { opacity: number }) {
             letterSpacing={0}
             material-toneMapped={false}
             renderOrder={20}
-            outlineColor="#1A0712"
+            outlineColor="#050505"
             outlineOpacity={0.32 * opacity}
             outlineWidth={0.006}
           >
             {label}
             <meshBasicMaterial
               attach="material"
-              color="#FFD2EF"
+              color="#00FFC2"
               transparent
               opacity={0.58 * opacity}
               blending={THREE.AdditiveBlending}
@@ -229,6 +229,7 @@ function HeroDodecahedronMesh({
     groupRef.current.rotation.x = elapsed * config.rotationSpeed
     groupRef.current.rotation.y = elapsed * config.rotationSpeed * 0.7
     groupRef.current.rotation.z = elapsed * config.rotationSpeed * 0.3
+    material.emissiveIntensity = 0.12 + Math.sin(elapsed * 1.4) * 0.08
   })
 
   return (
@@ -307,7 +308,7 @@ function StarChartMesh({ opacity }: { opacity: number }) {
 
   const ringMaterial = (
     <meshBasicMaterial
-      color="#D4AF37"
+      color="#FFD700"
       transparent
       opacity={0.22 * opacity}
       blending={THREE.AdditiveBlending}
@@ -340,7 +341,7 @@ function StarChartMesh({ opacity }: { opacity: number }) {
             />
           </bufferGeometry>
           <lineBasicMaterial
-            color="#D4AF37"
+            color="#FFD700"
             transparent
             opacity={0.28 * opacity}
             blending={THREE.AdditiveBlending}
@@ -356,7 +357,7 @@ function StarChartMesh({ opacity }: { opacity: number }) {
             />
           </bufferGeometry>
           <lineBasicMaterial
-            color="#F5F3F0"
+            color="#EDEDED"
             transparent
             opacity={0.3 * opacity}
             blending={THREE.AdditiveBlending}
@@ -386,7 +387,7 @@ function StarChartMesh({ opacity }: { opacity: number }) {
               </Sphere>
               <Torus args={[0.16, 0.004, 6, 36]}>
                 <meshBasicMaterial
-                  color="#D4AF37"
+                  color="#FFD700"
                   transparent
                   opacity={0.38 * opacity}
                   blending={THREE.AdditiveBlending}
@@ -442,8 +443,8 @@ function StarChartMesh({ opacity }: { opacity: number }) {
 
         <Dodecahedron args={[0.72, 0]}>
           <meshPhysicalMaterial
-            color="#FF2FB3"
-            emissive="#FF2FB3"
+            color="#B026FF"
+            emissive="#B026FF"
             emissiveIntensity={0.72 * opacity}
             transparent
             opacity={0.26 * opacity}
@@ -453,12 +454,12 @@ function StarChartMesh({ opacity }: { opacity: number }) {
             thickness={1.35}
             side={THREE.DoubleSide}
           />
-          <Edges color="#FF8AD8" transparent opacity={0.95 * opacity} />
+          <Edges color="#00FFC2" transparent opacity={0.95 * opacity} />
         </Dodecahedron>
 
         <Sphere args={[0.86, 32, 32]}>
           <meshBasicMaterial
-            color="#FF2FB3"
+            color="#B026FF"
             transparent
             opacity={0.035 * opacity}
             blending={THREE.AdditiveBlending}
@@ -506,8 +507,8 @@ function BinduEarthOutline({ opacity }: { opacity: number }) {
     <group ref={earthRef}>
       <Dodecahedron args={[0.46, 0]}>
         <meshPhysicalMaterial
-          color="#FF2FB3"
-          emissive="#FF2FB3"
+          color="#B026FF"
+          emissive="#B026FF"
           emissiveIntensity={0.42 * opacity}
           transparent
           opacity={0.68 * opacity}
@@ -529,7 +530,7 @@ function BinduEarthOutline({ opacity }: { opacity: number }) {
 
       <Torus args={[earthRadius, 0.009, 8, 192]}>
         <meshBasicMaterial
-          color="#D4AF37"
+          color="#FFD700"
           transparent
           opacity={0.62 * opacity}
           blending={THREE.AdditiveBlending}
@@ -540,7 +541,7 @@ function BinduEarthOutline({ opacity }: { opacity: number }) {
 
       <Torus args={[earthRadius, 0.006, 8, 192]} rotation={[Math.PI / 2, 0, 0]}>
         <meshBasicMaterial
-          color="#4A6741"
+          color="#88FF44"
           transparent
           opacity={0.48 * opacity}
           blending={THREE.AdditiveBlending}
@@ -551,7 +552,7 @@ function BinduEarthOutline({ opacity }: { opacity: number }) {
 
       <Sphere args={[earthRadius, 32, 32]}>
         <meshBasicMaterial
-          color="#4A6741"
+          color="#88FF44"
           transparent
           opacity={0.04 * opacity}
           blending={THREE.AdditiveBlending}
@@ -585,7 +586,7 @@ function BinduEarthOutline({ opacity }: { opacity: number }) {
           />
         </bufferGeometry>
         <lineBasicMaterial
-          color="#D4AF37"
+          color="#FFD700"
           transparent
           opacity={0.78 * opacity}
           blending={THREE.AdditiveBlending}
@@ -618,6 +619,8 @@ function SolidMesh({ type, opacity }: SolidMeshProps) {
       clearcoat: 0.3,
       clearcoatRoughness: 0.4,
       color: new THREE.Color(config.color),
+      emissive: new THREE.Color(config.color),
+      emissiveIntensity: 0.12,
       ior: 1.5,
       metalness: 0.3,
       opacity: opacity * config.opacity,
@@ -726,8 +729,8 @@ function ScrollScene({
   return (
     <>
       <ambientLight intensity={0.3} />
-      <pointLight position={[10, 10, 10]} intensity={0.8} color="#D4AF37" />
-      <pointLight position={[-10, -10, -5]} intensity={0.5} color="#6D4AFF" />
+      <pointLight position={[10, 10, 10]} intensity={0.8} color="#FFD700" />
+      <pointLight position={[-10, -10, -5]} intensity={0.5} color="#B026FF" />
       <directionalLight position={[0, 5, 5]} intensity={0.3} />
 
       {activeOpacity > 0.01 ? (
@@ -849,47 +852,6 @@ function buildLandPositions(radius: number) {
   return new Float32Array(positions)
 }
 
-function ParticleField() {
-  const pointsRef = useRef<THREE.Points>(null)
-  const isMobile = useIsMobile()
-  const particleCount = isMobile ? 520 : 1400
-
-  const positions = useMemo(() => {
-    const arr = new Float32Array(particleCount * 3)
-    for (let i = 0; i < particleCount; i += 1) {
-      arr[i * 3] = (seededRandom(i * 3) - 0.5) * 20
-      arr[i * 3 + 1] = (seededRandom(i * 3 + 1) - 0.5) * 20
-      arr[i * 3 + 2] = (seededRandom(i * 3 + 2) - 0.5) * 10 - 2
-    }
-    return arr
-  }, [particleCount])
-
-  useFrame((_state, delta) => {
-    if (!pointsRef.current) return
-    pointsRef.current.rotation.y += delta * 0.02
-    pointsRef.current.rotation.x += delta * 0.01
-  })
-
-  return (
-    <points ref={pointsRef}>
-      <bufferGeometry>
-        <bufferAttribute
-          attach="attributes-position"
-          args={[positions, 3]}
-          count={particleCount}
-        />
-      </bufferGeometry>
-      <pointsMaterial
-        size={0.017}
-        color="#F5F3F0"
-        transparent
-        opacity={0.58}
-        sizeAttenuation
-      />
-    </points>
-  )
-}
-
 export interface PlatonicBackgroundProps {
   sections: { id: string; solid: SolidType }[]
 }
@@ -968,7 +930,7 @@ export function PlatonicBackground({ sections }: PlatonicBackgroundProps) {
 
   if (!shouldRender3D) {
     return (
-      <div className="pointer-events-none fixed inset-0 z-0 bg-gradient-to-b from-amethyst via-obsidian to-obsidian" />
+      <div className="pointer-events-none fixed inset-0 z-0 grid-bg bg-void" />
     )
   }
 
@@ -1000,7 +962,6 @@ export function PlatonicBackground({ sections }: PlatonicBackgroundProps) {
           nextSolid={nextSolid}
           transitionProgress={transitionProgress}
         />
-        <ParticleField />
       </Canvas>
     </div>
   )

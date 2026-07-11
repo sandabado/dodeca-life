@@ -36,9 +36,9 @@ export default function ComparePage() {
         </p>
       </PageHero>
       <section className="px-6 py-20">
-        <div className="mx-auto max-w-6xl overflow-x-auto rounded-lg border border-gold/15">
+        <div className="mx-auto max-w-6xl overflow-x-auto rounded-lg border border-halo/15">
           <table className="w-full min-w-180 text-left text-sm">
-            <thead className="bg-gold/10 text-moonstone">
+            <thead className="bg-halo/10 text-bone">
               <tr>
                 {[
                   "Feature",
@@ -58,10 +58,10 @@ export default function ComparePage() {
             </thead>
             <tbody>
               {rows.map((row) => (
-                <tr className="border-t border-gold/10" key={row[0]}>
+                <tr className="border-t border-halo/10" key={row[0]}>
                   {row.map((cell, index) => (
                     <td
-                      className={`px-5 py-4 ${index === 1 ? "text-gold" : "text-moonstone/70"}`}
+                      className={`px-5 py-4 ${index === 1 ? "text-halo" : "text-bone/70"}`}
                       key={cell}
                     >
                       {cell}
@@ -72,12 +72,12 @@ export default function ComparePage() {
             </tbody>
           </table>
         </div>
-        <p className="mx-auto mt-10 max-w-3xl text-center text-lg leading-8 text-moonstone/72">
+        <p className="mx-auto mt-10 max-w-3xl text-center text-lg leading-8 text-bone/72">
           Other systems tell you your type. The Dodecanic System tells you your
           architecture — and where to build.
         </p>
         <div className="mt-8 text-center">
-          <Button size="lg" variant="gold" asChild>
+          <Button size="lg" variant="halo" asChild>
             <Link href="/reading">Get Your Reading →</Link>
           </Button>
         </div>

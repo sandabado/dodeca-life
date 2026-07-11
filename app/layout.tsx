@@ -1,18 +1,12 @@
 import type { Metadata } from "next"
-import { Cinzel, Inter, JetBrains_Mono } from "next/font/google"
+import { JetBrains_Mono, Space_Grotesk } from "next/font/google"
 
 import "./globals.css"
 import { ThemeProvider } from "@/components/theme-provider"
 
-const cinzel = Cinzel({
+const spaceGrotesk = Space_Grotesk({
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  variable: "--font-cinzel",
-})
-
-const inter = Inter({
-  subsets: ["latin"],
-  variable: "--font-inter",
+  variable: "--font-space-grotesk",
 })
 
 const jetbrainsMono = JetBrains_Mono({
@@ -21,9 +15,9 @@ const jetbrainsMono = JetBrains_Mono({
 })
 
 export const metadata: Metadata = {
-  title: "Whole Body Design | Discover Your House",
+  title: "Dodeca.Life | Decode Your House",
   description:
-    "The Dodecanic System. Twelve Houses of the Dodecahedron. Take the Whole Body Design Reading to discover your element, archetype, and pillar.",
+    "The Dodecanic System. Twelve Houses. One architecture. Enter your birth data and discover your design.",
 }
 
 export default function RootLayout({
@@ -36,9 +30,9 @@ export default function RootLayout({
       lang="en"
       suppressHydrationWarning
       data-scroll-behavior="smooth"
-      className={`${cinzel.variable} ${inter.variable} ${jetbrainsMono.variable}`}
+      className={`${spaceGrotesk.variable} ${jetbrainsMono.variable}`}
     >
-      <body className="bg-obsidian font-body text-moonstone antialiased">
+      <body className="bg-void font-body text-bone antialiased">
         <ThemeProvider>{children}</ThemeProvider>
       </body>
     </html>

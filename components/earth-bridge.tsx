@@ -72,7 +72,7 @@ const content: Record<EarthBridgeVariant, BridgeContent> = {
   default: {
     eyebrow: "The Constellation",
     title: "There’s a Whole Body waiting for you.",
-    body: "WholeBody Design tells you your House. wholebody.earth is where you build inside it — five pillars, manuals, music, events, consultations, and land.",
+    body: "Dodeca.Life tells you your House. wholebody.earth is where you build inside it — five pillars, manuals, music, events, consultations, and land.",
     cards: [
       {
         symbol: "🜂 🜁 🜄 🜃 ⊙",
@@ -145,7 +145,7 @@ const content: Record<EarthBridgeVariant, BridgeContent> = {
   about: {
     eyebrow: "The Ecosystem",
     title: "Two sites. One architecture.",
-    body: "Whole Body Design is the discovery layer — where you find your House and meet your people. wholebody.earth is the product layer — where the pillars live and the work is sold.",
+    body: "Dodecanic System is the discovery layer — where you find your House and meet your people. wholebody.earth is the product layer — where the pillars live and the work is sold.",
     cards: [
       {
         symbol: "🌍",
@@ -164,7 +164,7 @@ const content: Record<EarthBridgeVariant, BridgeContent> = {
       },
     ],
     microcopy:
-      "wholebody.design → Who you are. wholebody.earth → What you build.",
+      "dodeca.life → Who you are. wholebody.earth → What you build.",
   },
   pricing: {
     eyebrow: "What Your Membership Unlocks",
@@ -184,8 +184,8 @@ const content: Record<EarthBridgeVariant, BridgeContent> = {
   },
   faq: {
     eyebrow: "Related Question",
-    title: "How does wholebody.design connect to wholebody.earth?",
-    body: "WholeBody Design is where you discover your House and join the Guild. wholebody.earth is where the Codex, music, events, consultations, and Foundation land project live.",
+    title: "How does dodeca.life connect to wholebody.earth?",
+    body: "Dodeca.Life is where you decode your House and join the Guild. wholebody.earth is where the Codex, music, events, consultations, and Foundation land project live.",
     cards: [
       {
         title: "wholebody.earth",
@@ -200,7 +200,7 @@ const content: Record<EarthBridgeVariant, BridgeContent> = {
         label: "Browse the Codex →",
       },
     ],
-    microcopy: "wholebody.design → Discovery. wholebody.earth → Creation.",
+    microcopy: "dodeca.life → Discovery. wholebody.earth → Creation.",
   },
   "how-it-works": {
     eyebrow: "Step 7 — Build",
@@ -208,7 +208,7 @@ const content: Record<EarthBridgeVariant, BridgeContent> = {
     body: "Steps 1–6 happen here — discovery, understanding, and connection. Step 7 happens on wholebody.earth, where your pillar becomes real work.",
     cards: pillars,
     microcopy:
-      "wholebody.design → Who you are. wholebody.earth → What you build.",
+      "dodeca.life → Who you are. wholebody.earth → What you build.",
   },
   compare: {
     eyebrow: "The Advantage",
@@ -243,7 +243,7 @@ const content: Record<EarthBridgeVariant, BridgeContent> = {
         label: "Book a consultation →",
       },
     ],
-    microcopy: "wholebody.design → Discovery. wholebody.earth → Creation.",
+    microcopy: "dodeca.life → Discovery. wholebody.earth → Creation.",
   },
 }
 
@@ -263,36 +263,36 @@ export function EarthBridge({
           : "mx-auto max-w-2xl"
 
   return (
-    <section className="relative overflow-hidden border-t border-gold/10 bg-[radial-gradient(circle_at_80%_20%,rgba(51,26,82,0.18),transparent_38%),linear-gradient(135deg,#0d0d0d,#0a0a14)] py-16">
-      <div className="absolute inset-y-0 left-0 w-px bg-gold/20" />
+    <section className="relative overflow-hidden border-t border-mercury bg-carbon py-16">
+      <div className="absolute inset-0 grid-bg opacity-20" />
       <div className="relative mx-auto max-w-4xl px-6 text-center">
-        <p className="font-mono text-xs tracking-[0.3em] text-gold/60 uppercase">
+        <p className="font-mono text-xs tracking-[0.3em] text-plasma uppercase">
           {bridge.eyebrow}
         </p>
-        <h3 className="mt-4 font-display text-2xl text-moonstone sm:text-3xl">
+        <h3 className="mt-4 font-display text-2xl text-bone sm:text-3xl">
           {bridge.title}
         </h3>
-        <p className="mx-auto mt-5 max-w-3xl text-lg leading-8 text-moonstone/70">
+        <p className="mx-auto mt-5 max-w-3xl text-lg leading-8 text-ghost">
           {bridge.body}
         </p>
         {bridge.cards ? (
           <div className={`mt-8 grid gap-4 ${gridClass}`}>
             {bridge.cards.map((card) => (
               <div
-                className="rounded-lg border border-gold/20 bg-white/[0.03] p-5 text-left"
+                className="card-punk p-6 text-left group"
                 key={card.title}
               >
                 <p className="text-lg">{card.symbol}</p>
-                <h4 className="mt-2 font-display text-xl text-moonstone">
+                <h4 className="mt-2 font-display text-xl text-bone">
                   {card.title}
                 </h4>
-                <p className="mt-2 text-sm leading-6 text-moonstone/62">
+                <p className="mt-2 text-sm leading-6 text-ghost">
                   {card.description}
                 </p>
                 <Button
                   className="mt-5"
                   size="sm"
-                  variant="goldOutline"
+                  variant="outline"
                   asChild
                 >
                   <Link href={card.href}>{card.label}</Link>
@@ -301,8 +301,8 @@ export function EarthBridge({
             ))}
           </div>
         ) : null}
-        <p className="mt-8 font-mono text-xs text-moonstone/40">
-          {bridge.microcopy}
+        <p className="mt-8 font-mono text-xs text-ghost/40">
+          → wholebody.earth · where the work lives
         </p>
       </div>
     </section>
